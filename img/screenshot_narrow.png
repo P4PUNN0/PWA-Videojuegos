@@ -1,0 +1,45 @@
+<svg width="540" height="720" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fondo -->
+  <rect width="540" height="720" fill="#0d0d0f"/>
+  
+  <!-- Header -->
+  <defs>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0055ff;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="540" height="120" fill="url(#headerGrad)"/>
+  
+  <!-- Título -->
+  <text x="270" y="75" font-size="48" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" fill="white">🎮</text>
+  <text x="270" y="105" font-size="32" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" fill="#d4af37">VIDEOJUEGOS</text>
+  
+  <!-- Tarjeta 1 -->
+  <g>
+    <rect x="20" y="150" width="500" height="140" rx="15" fill="#1c1c21" stroke="#0055ff" stroke-width="2"/>
+    <rect x="30" y="160" width="480" height="70" rx="10" fill="#FF6B6B"/>
+    <text x="270" y="200" font-size="60" font-family="Arial, sans-serif" text-anchor="middle" fill="white">💥</text>
+    <text x="270" y="285" font-size="24" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" fill="#d4af37">ACCIÓN</text>
+  </g>
+  
+  <!-- Tarjeta 2 -->
+  <g>
+    <rect x="20" y="310" width="500" height="140" rx="15" fill="#1c1c21" stroke="#0055ff" stroke-width="2"/>
+    <rect x="30" y="320" width="480" height="70" rx="10" fill="#4ECDC4"/>
+    <text x="270" y="360" font-size="60" font-family="Arial, sans-serif" text-anchor="middle" fill="white">♟️</text>
+    <text x="270" y="445" font-size="24" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" fill="#d4af37">ESTRATEGIA</text>
+  </g>
+  
+  <!-- Tarjeta 3 -->
+  <g>
+    <rect x="20" y="470" width="500" height="140" rx="15" fill="#1c1c21" stroke="#0055ff" stroke-width="2"/>
+    <rect x="30" y="480" width="480" height="70" rx="10" fill="#95E1D3"/>
+    <text x="270" y="520" font-size="60" font-family="Arial, sans-serif" text-anchor="middle" fill="white">⚔️</text>
+    <text x="270" y="605" font-size="24" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" fill="#d4af37">RPG</text>
+  </g>
+  
+  <!-- Footer -->
+  <rect width="540" height="60" y="660" fill="#111114" stroke="#0055ff" stroke-width="2"/>
+  <text x="270" y="695" font-size="14" font-family="Arial, sans-serif" text-anchor="middle" fill="#d4af37">Progressive Web App</text>
+</svg>

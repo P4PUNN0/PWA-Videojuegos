@@ -1,0 +1,56 @@
+<svg width="1280" height="720" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fondo -->
+  <rect width="1280" height="720" fill="#0d0d0f"/>
+  
+  <!-- Header -->
+  <defs>
+    <linearGradient id="headerGradWide" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0055ff;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="100" fill="url(#headerGradWide)"/>
+  
+  <!-- Título -->
+  <text x="640" y="65" font-size="56" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" fill="white">🎮 VIDEOJUEGOS GOOD 🎮</text>
+  
+  <!-- Tarjeta 1 - Acción -->
+  <g>
+    <rect x="30" y="130" width="290" height="560" rx="15" fill="#1c1c21" stroke="#0055ff" stroke-width="2"/>
+    <rect x="40" y="140" width="270" height="200" rx="10" fill="#FF6B6B"/>
+    <text x="175" y="245" font-size="100" font-family="Arial, sans-serif" text-anchor="middle" fill="white">💥</text>
+    <text x="175" y="410" font-size="28" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" fill="#d4af37">ACCIÓN</text>
+    <text x="175" y="500" font-size="16" font-family="Arial, sans-serif" text-anchor="middle" fill="#aaa">Adrenalina al</text>
+    <text x="175" y="520" font-size="16" font-family="Arial, sans-serif" text-anchor="middle" fill="#aaa">máximo</text>
+  </g>
+  
+  <!-- Tarjeta 2 - Estrategia -->
+  <g>
+    <rect x="345" y="130" width="290" height="560" rx="15" fill="#1c1c21" stroke="#0055ff" stroke-width="2"/>
+    <rect x="355" y="140" width="270" height="200" rx="10" fill="#4ECDC4"/>
+    <text x="490" y="245" font-size="100" font-family="Arial, sans-serif" text-anchor="middle" fill="white">♟️</text>
+    <text x="490" y="410" font-size="28" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" fill="#d4af37">ESTRATEGIA</text>
+    <text x="490" y="500" font-size="16" font-family="Arial, sans-serif" text-anchor="middle" fill="#aaa">Desafía tu</text>
+    <text x="490" y="520" font-size="16" font-family="Arial, sans-serif" text-anchor="middle" fill="#aaa">mente</text>
+  </g>
+  
+  <!-- Tarjeta 3 - RPG -->
+  <g>
+    <rect x="660" y="130" width="290" height="560" rx="15" fill="#1c1c21" stroke="#0055ff" stroke-width="2"/>
+    <rect x="670" y="140" width="270" height="200" rx="10" fill="#95E1D3"/>
+    <text x="805" y="245" font-size="100" font-family="Arial, sans-serif" text-anchor="middle" fill="white">⚔️</text>
+    <text x="805" y="410" font-size="28" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" fill="#d4af37">RPG</text>
+    <text x="805" y="500" font-size="16" font-family="Arial, sans-serif" text-anchor="middle" fill="#aaa">Mundos</text>
+    <text x="805" y="520" font-size="16" font-family="Arial, sans-serif" text-anchor="middle" fill="#aaa">fantásticos</text>
+  </g>
+  
+  <!-- Tarjeta 4 - Deportes -->
+  <g>
+    <rect x="975" y="130" width="275" height="560" rx="15" fill="#1c1c21" stroke="#0055ff" stroke-width="2"/>
+    <rect x="985" y="140" width="255" height="200" rx="10" fill="#F38181"/>
+    <text x="1112" y="245" font-size="100" font-family="Arial, sans-serif" text-anchor="middle" fill="white">⚽</text>
+    <text x="1112" y="410" font-size="28" font-family="Arial, sans-serif" font-weight="bold" text-anchor="middle" fill="#d4af37">DEPORTES</text>
+    <text x="1112" y="500" font-size="16" font-family="Arial, sans-serif" text-anchor="middle" fill="#aaa">Competencia</text>
+    <text x="1112" y="520" font-size="16" font-family="Arial, sans-serif" text-anchor="middle" fill="#aaa">deportiva</text>
+  </g>
+</svg>

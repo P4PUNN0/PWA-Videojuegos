@@ -1,0 +1,146 @@
+  <!DOCTYPE html>
+<!-- PWA Videojuegos - Clase Muestra -->
+<html lang="es">
+  <head>
+    <!-- Metadatos Esenciales -->
+    <meta charset="UTF-8">
+    <!--PWA-->
+    <link rel="manifest" href="./manifest.json"> 
+    <meta name="theme-color" content="#0055ff">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="GOOD">
+    <link rel="apple-touch-icon" href="./img/icon_192.png">
+    <link rel="icon" type="image/png" href="./img/favicon.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Videojuegos GOOD - PWA</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>🎮 VIDEOJUEGOS GOOD</h1>
+    </header>
+
+    <main>
+      <!-- CONTENEDOR DE TARJETAS DE JUEGOS -->
+      <div class="container">
+        <div class="card">
+          <div class="img-container">
+            <img src="./img/accion.svg" alt="Acción">
+          </div>
+          <div class="card-info">
+            <h3>Juegos de Acción</h3>
+            <p>Adrenalina al máximo con los mejores juegos de acción</p>
+            <button class="btn-card">Explorar</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="img-container">
+            <img src="./img/estrategia.svg" alt="Estrategia">
+          </div>
+          <div class="card-info">
+            <h3>Estrategia</h3>
+            <p>Desafía tu mente con juegos de estrategia y lógica</p>
+            <button class="btn-card">Explorar</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="img-container">
+            <img src="./img/rpg.svg" alt="RPG">
+          </div>
+          <div class="card-info">
+            <h3>RPG</h3>
+            <p>Sumérgete en mundos fantásticos llenos de aventuras</p>
+            <button class="btn-card">Explorar</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="img-container">
+            <img src="./img/deportes.svg" alt="Deportes">
+          </div>
+          <div class="card-info">
+            <h3>Deportes</h3>
+            <p>Vive la emoción de la competencia deportiva</p>
+            <button class="btn-card">Explorar</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="img-container">
+            <img src="./img/puzzle.svg" alt="Puzzle">
+          </div>
+          <div class="card-info">
+            <h3>Puzzle</h3>
+            <p>Resuelve enigmas y acertijos en juegos de lógica</p>
+            <button class="btn-card">Explorar</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="img-container">
+            <img src="./img/multijugador.svg" alt="Multijugador">
+          </div>
+          <div class="card-info">
+            <h3>Multijugador</h3>
+            <p>Juega con amigos en línea y demuestra tu habilidad</p>
+            <button class="btn-card">Explorar</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECCIÓN DE REGISTRO -->
+      <section class="registro-section">
+        <div class="flex-registro">
+          <!-- FORMULARIO -->
+          <div class="form-container">
+            <h2>Únete a Nuestra Comunidad</h2>
+            <form id="formulario">
+              <div class="form-group">
+                <label for="nombre">Nombre de Usuario:</label>
+                <input type="text" id="nombre" name="nombre" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Correo Electrónico:</label>
+                <input type="email" id="email" name="email" required>
+              </div>
+              <div class="form-group">
+                <label for="juego">Juego Favorito:</label>
+                <input type="text" id="juego" name="juego" placeholder="Ej: Fortnite, Minecraft...">
+              </div>
+              <div class="form-group">
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="3" placeholder="Cuéntanos sobre ti..."></textarea>
+              </div>
+              <button type="submit" class="btn-registro">REGISTRARSE</button>
+            </form>
+          </div>
+
+          <!-- HISTORIAL -->
+          <div class="history-container">
+            <div class="history-header">
+              <h2>Registros Recientes</h2>
+              <button class="btn-clear" id="btn-clear">Limpiar</button>
+            </div>
+            <div id="historial"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>&copy; 2024 Videojuegos GOOD - PWA. Una práctica educativa de Progressive Web Apps</p>
+      <div class="social-links">
+        <a href="#">Twitter</a>
+        <a href="#">Discord</a>
+        <a href="#">YouTube</a>
+      </div>
+    </footer>
+
+    <!-- PWA Service Worker -->
+    <script src="./script.js"></script>
+  </body>
+</html>
